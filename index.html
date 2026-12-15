@@ -5,11 +5,25 @@
   </head>
   
   <body>
-    <h1><b>Dashboard Studio</b></h1>
-    <p>Turn your spreadsheets into meaningful insights</p>
+    <h1>Dashboard Studio</h1>
+    <p>Turn your spreadsheets into meaningful insights.</p>
 
-    <button>Upload Excel</button>
-    <input type="file" accept=".xlsx,.xls,.csv">
+    <div id="uplaodBox">
+      <h2>Upload your spreadsheet</h2>
+      <p>Drag and drop your Excel file here</p>
+      <p>Supported formats: XLSX , XLS, CSV</p>
+
+      <button onClick="document.getElementbyId('fileInput').click()">
+        Choose File
+      </button>
+
+      <input
+          type="file"
+          id="fileInput"
+          accept=".xlsx,.xls.csv"
+          hidden
+        >
+    </div>  
     
   </body>
 </html>
